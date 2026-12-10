@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Mistral AI provides state-of-the-art large language models and AI APIs for developers and enterprises.
+Mistral AI provides frontier open‑weight artificial‑intelligence models that organizations can run on‑premises, in their VPC, or via Mistral’s infrastructure. It offers tools for customizing models with customer data, a development studio for building AI agents, and dedicated inference compute for predictable throughput. Its customers include large energy companies, semiconductor and aircraft manufacturers, major banks, and government entities.
 
 **Areas:** Embeddings · Machine Learning · Agents · OCR · LLM · Foundation Models
 
@@ -72,7 +72,7 @@ Mistral AI provides state-of-the-art large language models and AI APIs for devel
 
 Everything profiled for Mistral AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mistral/](https://apis.io/providers/mistral/)** — or go straight to one of the APIs or properties below.
 
-### APIs (17)
+### APIs (70)
 
 - [Mistral AI Agents API](https://apis.io/apis/mistral/mistral-agents-api/) — Agent completion operations
 - [Mistral AI Audio API](https://apis.io/apis/mistral/mistral-audio-api/) — Audio transcription operations
@@ -86,11 +86,64 @@ Everything profiled for Mistral AI is published on APIs.io rather than in this r
 - [Mistral AI OCR API](https://apis.io/apis/mistral/mistral-ocr-api/) — Document OCR and text extraction operations
 - [Mistral AI Chat Completions API](https://apis.io/apis/mistral/mistral-chat-completions-api/) — Endpoints for generating chat completions using Mistral language models in a conversational format.
 - [Mistral AI Training Jobs API](https://apis.io/apis/mistral/mistral-training-jobs-api/) — Endpoints for creating and managing training jobs including pre-training, supervised fine-tuning, and reinforcement learning pipelines.
-- [Mistral Embeddings API](https://apis.io/apis/mistral/mistral-embeddings-api/) — Generate vector embeddings for text and code for retrieval, clustering, classification, and semantic search.
-- [Mistral Moderation API](https://apis.io/apis/mistral/mistral-moderation-api/) — Content moderation and classification API for detecting harmful content across nine safety categories for text and chat.
+- [Mistral Embeddings API](https://apis.io/apis/mistral/mistral-embeddings-api-2/) — Generate vector embeddings for text and code for retrieval, clustering, classification, and semantic search.
+- [Mistral Moderation API](https://apis.io/apis/mistral/mistral-moderation-api-2/) — Content moderation and classification API for detecting harmful content across nine safety categories for text and chat.
 - [Mistral AI Fine-Tuning API](https://apis.io/apis/mistral/mistral-ai-fine-tuning-api/) — Fine-tuning API for customizing Mistral models on your own datasets, supporting text, vision, and classifier fine-tuning.
 - [Mistral AI Batch API](https://apis.io/apis/mistral/mistral-ai-batch-api/) — Batch inference API for processing up to one million requests asynchronously at reduced cost across most endpoints.
 - [Mistral AI Audio Transcription API](https://apis.io/apis/mistral/mistral-ai-audio-transcription-api/) — Audio transcription API powered by Voxtral for speech-to-text with diarization, word-level timestamps, and streaming.
+- [Mistral AI Audio.agents API](https://apis.io/apis/mistral/mistral-audio-agents-api/) — API for audio agents.
+- [Mistral AI Audio.sessions API](https://apis.io/apis/mistral/mistral-audio-sessions-api/) — API for real-time audio agent sessions.
+- [Mistral AI Audio.speech API](https://apis.io/apis/mistral/mistral-audio-speech-api/) — API for speech generation.
+- [Mistral AI Audio.transcriptions API](https://apis.io/apis/mistral/mistral-audio-transcriptions-api/) — API for audio transcription.
+- [Mistral AI Audio.voices API](https://apis.io/apis/mistral/mistral-audio-voices-api/) — API for voice management.
+- [Mistral AI Batch API](https://apis.io/apis/mistral/mistral-batch-api/) — Batch API
+- [Mistral AI Beta.admin.api Keys API](https://apis.io/apis/mistral/mistral-beta-admin-api-keys-api/) — (beta) Admin API - manage API keys. Requires an admin API key.
+- [Mistral AI Beta.admin.audit Logs API](https://apis.io/apis/mistral/mistral-beta-admin-audit-logs-api/) — (beta) Admin API - access audit logs. Requires an admin API key.
+- [Mistral AI Beta.admin.billing API](https://apis.io/apis/mistral/mistral-beta-admin-billing-api/) — (beta) Admin API - manage spend limits, rate limits and roles. Requires an admin API key.
+- [Mistral AI Beta.admin.scim API](https://apis.io/apis/mistral/mistral-beta-admin-scim-api/) — (beta) Admin - Scim API.
+- [Mistral AI Beta.admin.user Groups API](https://apis.io/apis/mistral/mistral-beta-admin-user-groups-api/) — (beta) Admin API - manage user groups. Requires an admin API key.
+- [Mistral AI Beta.admin.users API](https://apis.io/apis/mistral/mistral-beta-admin-users-api/) — (beta) Admin API - manage users. Requires an admin API key.
+- [Mistral AI Beta.admin.vibe Code Analytics API](https://apis.io/apis/mistral/mistral-beta-admin-vibe-code-analytics-api/) — Admin usage analytics for Vibe Code.
+- [Mistral AI Beta.admin.vibe Work Analytics API](https://apis.io/apis/mistral/mistral-beta-admin-vibe-work-analytics-api/) — Admin usage analytics for Vibe Work.
+- [Mistral AI Beta.admin.workspaces API](https://apis.io/apis/mistral/mistral-beta-admin-workspaces-api/) — (beta) Admin API - manage workspaces. Requires an admin API key.
+- [Mistral AI Beta.agents API](https://apis.io/apis/mistral/mistral-beta-agents-api/) — (beta) Agents API
+- [Mistral AI Beta.billing API](https://apis.io/apis/mistral/mistral-beta-billing-api/) — (beta) Billing API.
+- [Mistral AI Beta.connectors API](https://apis.io/apis/mistral/mistral-beta-connectors-api/) — (beta) Connectors API - manage your connectors
+- [Mistral AI Beta.context.search Indexes API](https://apis.io/apis/mistral/mistral-beta-context-search-indexes-api/) — (beta) Context - Search Indexes API.
+- [Mistral AI Beta.conversations API](https://apis.io/apis/mistral/mistral-beta-conversations-api/) — (beta) Conversations API
+- [Mistral AI Beta.libraries.accesses API](https://apis.io/apis/mistral/mistral-beta-libraries-accesses-api/) — (beta) Libraries API - manage access to a library.
+- [Mistral AI Beta.libraries API](https://apis.io/apis/mistral/mistral-beta-libraries-api/) — (beta) Libraries API to create and manage libraries - index your documents to enhance agent capabilities.
+- [Mistral AI Beta.libraries.documents API](https://apis.io/apis/mistral/mistral-beta-libraries-documents-api/) — (beta) Libraries API - manage documents in a library.
+- [Mistral AI Beta.observability.datasets API](https://apis.io/apis/mistral/mistral-beta-observability-datasets-api/) — (beta) Observability API - datasets.
+- [Mistral AI Beta.observability.datasets.records API](https://apis.io/apis/mistral/mistral-beta-observability-datasets-records-api/) — (beta) Observability API - dataset records.
+- [Mistral AI Beta.observability.evaluations API](https://apis.io/apis/mistral/mistral-beta-observability-evaluations-api/) — (beta) Observability - Evaluations API.
+- [Mistral AI Beta.observability.evaluations.optimizations API](https://apis.io/apis/mistral/mistral-beta-observability-evaluations-optimizations-api/) — (beta) Observability - Evaluations - Optimizations API.
+- [Mistral AI Beta.observability.evaluations.projects API](https://apis.io/apis/mistral/mistral-beta-observability-evaluations-projects-api/) — (beta) Observability - Evaluations - Projects API.
+- [Mistral AI Beta.observability.evaluations.records API](https://apis.io/apis/mistral/mistral-beta-observability-evaluations-records-api/) — (beta) Observability - Evaluations - Records API.
+- [Mistral AI Beta.observability.evaluations.runs API](https://apis.io/apis/mistral/mistral-beta-observability-evaluations-runs-api/) — (beta) Observability - Evaluations - Runs API.
+- [Mistral AI Beta.observability.evaluations.scorers API](https://apis.io/apis/mistral/mistral-beta-observability-evaluations-scorers-api/) — (beta) Observability - Evaluations - Scorers API.
+- [Mistral AI Beta.observability.logs API](https://apis.io/apis/mistral/mistral-beta-observability-logs-api/) — (beta) Observability API - logs.
+- [Mistral AI Beta.observability.spans API](https://apis.io/apis/mistral/mistral-beta-observability-spans-api/) — (beta) Observability API - spans.
+- [Mistral AI Beta.observability.traces API](https://apis.io/apis/mistral/mistral-beta-observability-traces-api/) — (beta) Observability API - traces.
+- [Mistral AI Beta.prompts API](https://apis.io/apis/mistral/mistral-beta-prompts-api/) — (beta) Prompts API.
+- [Mistral AI Beta.rag.ingestion Pipeline Configurations API](https://apis.io/apis/mistral/mistral-beta-rag-ingestion-pipeline-configurations-api/) — (beta) RAG API - ingestion pipeline configurations.
+- [Mistral AI Beta.service Accounts API](https://apis.io/apis/mistral/mistral-beta-service-accounts-api/) — (beta) Service Accounts API.
+- [Mistral AI Beta.skills API](https://apis.io/apis/mistral/mistral-beta-skills-api/) — (beta) Skills API.
+- [Mistral AI Beta.triggers API](https://apis.io/apis/mistral/mistral-beta-triggers-api/) — (beta) Triggers API.
+- [Mistral AI Beta.users API](https://apis.io/apis/mistral/mistral-beta-users-api/) — (beta) Users API.
+- [Mistral AI Beta.webhooks API](https://apis.io/apis/mistral/mistral-beta-webhooks-api/) — (beta) Webhooks API.
+- [Mistral AI Classifiers API](https://apis.io/apis/mistral/mistral-classifiers-api/) — Classifiers API.
+- [Mistral AI Events API](https://apis.io/apis/mistral/mistral-events-api/) — Events API.
+- [Mistral AI Realtime.sessions API](https://apis.io/apis/mistral/mistral-realtime-sessions-api/) — Realtime - Sessions API.
+- [Mistral AI Responses API](https://apis.io/apis/mistral/mistral-responses-api/) — Stateless Responses API for text, images, reasoning, function calls, and streaming.
+- [Mistral AI Watermarking API](https://apis.io/apis/mistral/mistral-watermarking-api/) — Watermarking API.
+- [Mistral AI Workflows API](https://apis.io/apis/mistral/mistral-workflows-api/) — Workflows API.
+- [Mistral AI Workflows.deployments API](https://apis.io/apis/mistral/mistral-workflows-deployments-api/) — Workflows API - deployments.
+- [Mistral AI Workflows.events API](https://apis.io/apis/mistral/mistral-workflows-events-api/) — Workflows API - events.
+- [Mistral AI Workflows.executions API](https://apis.io/apis/mistral/mistral-workflows-executions-api/) — Workflows API - executions.
+- [Mistral AI Workflows.metrics API](https://apis.io/apis/mistral/mistral-workflows-metrics-api/) — Workflows API - metrics.
+- [Mistral AI Workflows.runs API](https://apis.io/apis/mistral/mistral-workflows-runs-api/) — Workflows API - runs.
+- [Mistral AI Workflows.schedules API](https://apis.io/apis/mistral/mistral-workflows-schedules-api/) — Workflows API - schedules.
 
 ### Published properties
 
@@ -110,30 +163,31 @@ Individual events and webhooks the provider emits.
 - [/chat/completions](https://apis.io/channels/mistral/chat-completions/)
 - [/fim/completions](https://apis.io/channels/mistral/fim-completions/)
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/mistral/](https://apis.io/graphqls/mistral/mistral-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Mistral Agentic Access](https://apis.io/agentic-access/mistral/mistral-agentic-access/)
+- [Mistral AI Agentic Access](https://apis.io/agentic-access/mistral/mistral-agentic-access/)
 
-#### JSON Schema (66)
+#### JSON Schema (94)
 
 The data models the API reads and writes.
 
+- [AgentCompletionRequest](https://apis.io/schemas/mistral/mistral-agent-completion-request/)
+- [AgentCompletionResponse](https://apis.io/schemas/mistral/mistral-agent-completion-response/)
+- [AgentCompletionStreamResponse](https://apis.io/schemas/mistral/mistral-agent-completion-stream-response/)
 - [AgentCompletionChoice](https://apis.io/schemas/mistral/mistral-agentcompletionchoice/)
 - [AgentCompletionRequest](https://apis.io/schemas/mistral/mistral-agentcompletionrequest/)
 - [AgentCompletionResponse](https://apis.io/schemas/mistral/mistral-agentcompletionresponse/)
 - [AgentCompletionStreamResponse](https://apis.io/schemas/mistral/mistral-agentcompletionstreamresponse/)
 - [Mistral AI Batch Job](https://apis.io/schemas/mistral/mistral-batch-job/)
+- [BatchJobList](https://apis.io/schemas/mistral/mistral-batch-job-list/)
 - [BatchJob](https://apis.io/schemas/mistral/mistral-batchjob/)
 - [BatchJobList](https://apis.io/schemas/mistral/mistral-batchjoblist/)
 - [Mistral Chat Completion](https://apis.io/schemas/mistral/mistral-chat-completion/)
+- [ChatCompletionRequest](https://apis.io/schemas/mistral/mistral-chat-completion-request/)
+- [ChatCompletionResponse](https://apis.io/schemas/mistral/mistral-chat-completion-response/)
+- [ChatModerationRequest](https://apis.io/schemas/mistral/mistral-chat-moderation-request/)
 - [ChatCompletionChoice](https://apis.io/schemas/mistral/mistral-chatcompletionchoice/)
 - [ChatCompletionRequest](https://apis.io/schemas/mistral/mistral-chatcompletionrequest/)
 - [ChatCompletionResponse](https://apis.io/schemas/mistral/mistral-chatcompletionresponse/)
@@ -142,22 +196,15 @@ The data models the API reads and writes.
 - [ChatModerationRequest](https://apis.io/schemas/mistral/mistral-chatmoderationrequest/)
 - [Choice](https://apis.io/schemas/mistral/mistral-choice/)
 - [ContentPart](https://apis.io/schemas/mistral/mistral-contentpart/)
-- [CreateBatchJobRequest](https://apis.io/schemas/mistral/mistral-createbatchjobrequest/)
-- [CreateFineTuningJobRequest](https://apis.io/schemas/mistral/mistral-createfinetuningjobrequest/)
-- [CreateTrainingJobRequest](https://apis.io/schemas/mistral/mistral-createtrainingjobrequest/)
-- [DeleteFileResponse](https://apis.io/schemas/mistral/mistral-deletefileresponse/)
-- [DeleteModelResponse](https://apis.io/schemas/mistral/mistral-deletemodelresponse/)
-- [DocumentInput](https://apis.io/schemas/mistral/mistral-documentinput/)
-- [Embedding](https://apis.io/schemas/mistral/mistral-embedding/)
-- [EmbeddingObject](https://apis.io/schemas/mistral/mistral-embeddingobject/)
-- [EmbeddingRequest](https://apis.io/schemas/mistral/mistral-embeddingrequest/)
-- …and 41 more published on APIs.io
+- [CreateBatchJobRequest](https://apis.io/schemas/mistral/mistral-create-batch-job-request/)
+- [CreateFineTuningJobRequest](https://apis.io/schemas/mistral/mistral-create-fine-tuning-job-request/)
+- …and 69 more published on APIs.io
 
 #### JSON Structure (1)
 
 Data models expressed in JSON Structure.
 
-- [Mistral Structure](https://apis.io/json-structure/mistral/mistral-structure/)
+- [Mistral AI Structure](https://apis.io/json-structure/mistral/mistral-structure/)
 
 #### JSON-LD (1)
 
@@ -202,37 +249,56 @@ Postman and Open Collection request collections.
 - [Mistral AI Agents OCR API](https://apis.io/collections/mistral/open-mistral-ocr-api/)
 - …and 9 more published on APIs.io
 
-#### Governance rules (2)
+#### Overlays (12)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Mistral AI Agents Api Phrasing Overlay](https://apis.io/overlays/mistral/mistral-agents-api-phrasing-overlay/)
+- [Mistral AI Audio Api Phrasing Overlay](https://apis.io/overlays/mistral/mistral-audio-api-phrasing-overlay/)
+- [Mistral AI Batch Jobs Api Phrasing Overlay](https://apis.io/overlays/mistral/mistral-batch-jobs-api-phrasing-overlay/)
+- [Mistral AI Chat Completions Api Phrasing Overlay](https://apis.io/overlays/mistral/mistral-chat-completions-api-phrasing-overlay/)
+- [Mistral AI Embeddings Api Phrasing Overlay](https://apis.io/overlays/mistral/mistral-embeddings-api-phrasing-overlay/)
+- [Mistral AI Files Api Phrasing Overlay](https://apis.io/overlays/mistral/mistral-files-api-phrasing-overlay/)
+- [Mistral AI Fim Api Phrasing Overlay](https://apis.io/overlays/mistral/mistral-fim-api-phrasing-overlay/)
+- [Mistral AI Fine Tuning Jobs Api Phrasing Overlay](https://apis.io/overlays/mistral/mistral-fine-tuning-jobs-api-phrasing-overlay/)
+- [Mistral AI Models Api Phrasing Overlay](https://apis.io/overlays/mistral/mistral-models-api-phrasing-overlay/)
+- [Mistral AI Moderation Api Phrasing Overlay](https://apis.io/overlays/mistral/mistral-moderation-api-phrasing-overlay/)
+- [Mistral AI Ocr Api Phrasing Overlay](https://apis.io/overlays/mistral/mistral-ocr-api-phrasing-overlay/)
+- [Mistral AI Training Jobs Api Phrasing Overlay](https://apis.io/overlays/mistral/mistral-training-jobs-api-phrasing-overlay/)
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Mistral AI — asyncapi rules](https://apis.io/rules/mistral/mistral-asyncapi-spectral-rules/)
 - [Mistral AI — jsonschema rules](https://apis.io/rules/mistral/mistral-jsonschema-spectral-rules/)
+- [Mistral AI API Rules](https://apis.io/rules/mistral/mistral-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Mistral Authentication](https://apis.io/security/mistral/mistral-authentication/)
-- [Mistral Domain Security](https://apis.io/security/mistral/mistral-domain-security/)
+- [Mistral AI Authentication](https://apis.io/security/mistral/mistral-authentication/)
+- [Mistral AI Domain Security](https://apis.io/security/mistral/mistral-domain-security/)
+- [Mistral AI Vulnerability Disclosure](https://apis.io/security/mistral/mistral-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Mistral Plans Pricing](https://apis.io/plans/mistral/mistral-plans-pricing/)
+- [Mistral AI Plans Pricing](https://apis.io/plans/mistral/mistral-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Mistral Rate Limits](https://apis.io/rate-limits/mistral/mistral-rate-limits/)
+- [Mistral AI Rate Limits](https://apis.io/rate-limits/mistral/mistral-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Mistral Finops](https://apis.io/finops/mistral/mistral-finops/)
+- [Mistral AI Finops](https://apis.io/finops/mistral/mistral-finops/)
 
 ## Where to find this API
 
@@ -242,27 +308,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://docs.mistral.ai)
 - [Getting started](https://docs.mistral.ai/getting-started/)
 - [Pricing](https://mistral.ai/technology/#pricing)
+- [Support](https://help.mistral.ai/en/)
 - [Changelog](https://docs.mistral.ai/getting-started/changelog)
 - [Blog](https://mistral.ai/news)
+- [Security](https://hackerone.com/58acc269-165e-4d18-a2d8-61f296cdea60/embedded_submissions/new)
+- [Trust centre](https://trust.mistral.ai/)
 - [Terms of service](https://mistral.ai/terms/)
-- [Privacy policy](https://mistral.ai/privacy/)
+- [Privacy policy](https://legal.mistral.ai/terms/privacy-policy?language=en-US)
 - [GitHub](https://github.com/mistralai)
 - [Status](https://status.mistral.ai)
 
 ## API Evangelist rating
 
-**Kin Score 47.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 76.8 |
-| Contract quality | 64.9 |
+| Discoverability | 69.6 |
+| Contract quality | 68.0 |
 | Contract governance | 13.6 |
-| Operational transparency | 42.1 |
+| Operational transparency | 45.2 |
 | Developer ergonomics | 58.3 |
-| Access clarity | 27.6 |
+| Access clarity | 27.7 |
 
-**Agent readiness 28.8** — agent-ready
+**Agent readiness 32.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -273,9 +342,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -287,8 +356,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 19.1** — AI & Biometrics
+**Regulatory alignment 13.6** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/mistral/](https://apis.io/providers/mistral/).
 
