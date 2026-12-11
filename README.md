@@ -74,16 +74,10 @@ Everything profiled for Mistral AI is published on APIs.io rather than in this r
 
 ### APIs (70)
 
-- [Mistral AI Agents API](https://apis.io/apis/mistral/mistral-agents-api/) — Agent completion operations
 - [Mistral AI Audio API](https://apis.io/apis/mistral/mistral-audio-api/) — Audio transcription operations
 - [Mistral AI Batch Jobs API](https://apis.io/apis/mistral/mistral-batch-jobs-api/) — Batch inference job operations
-- [Mistral AI Embeddings API](https://apis.io/apis/mistral/mistral-embeddings-api/) — Text embedding operations
-- [Mistral AI Files API](https://apis.io/apis/mistral/mistral-files-api/) — File management operations
-- [Mistral AI FIM API](https://apis.io/apis/mistral/mistral-fim-api/) — Fill-in-the-Middle code completion operations
 - [Mistral AI Fine-Tuning Jobs API](https://apis.io/apis/mistral/mistral-fine-tuning-jobs-api/) — Create and manage fine-tuning jobs
-- [Mistral AI Models API](https://apis.io/apis/mistral/mistral-models-api/) — Model management operations
 - [Mistral AI Moderation API](https://apis.io/apis/mistral/mistral-moderation-api/) — Content moderation and classification operations
-- [Mistral AI OCR API](https://apis.io/apis/mistral/mistral-ocr-api/) — Document OCR and text extraction operations
 - [Mistral AI Chat Completions API](https://apis.io/apis/mistral/mistral-chat-completions-api/) — Endpoints for generating chat completions using Mistral language models in a conversational format.
 - [Mistral AI Training Jobs API](https://apis.io/apis/mistral/mistral-training-jobs-api/) — Endpoints for creating and managing training jobs including pre-training, supervised fine-tuning, and reinforcement learning pipelines.
 - [Mistral Embeddings API](https://apis.io/apis/mistral/mistral-embeddings-api-2/) — Generate vector embeddings for text and code for retrieval, clustering, classification, and semantic search.
@@ -144,16 +138,23 @@ Everything profiled for Mistral AI is published on APIs.io rather than in this r
 - [Mistral AI Workflows.metrics API](https://apis.io/apis/mistral/mistral-workflows-metrics-api/) — Workflows API - metrics.
 - [Mistral AI Workflows.runs API](https://apis.io/apis/mistral/mistral-workflows-runs-api/) — Workflows API - runs.
 - [Mistral AI Workflows.schedules API](https://apis.io/apis/mistral/mistral-workflows-schedules-api/) — Workflows API - schedules.
+- [Mistral AI Agents API](https://apis.io/apis/mistral/mistral-agents-api/) — Agent completion operations
+- [Mistral AI Embeddings API](https://apis.io/apis/mistral/mistral-embeddings-api/) — Text embedding operations
+- [Mistral AI Files API](https://apis.io/apis/mistral/mistral-files-api/) — File management operations
+- [Mistral AI FIM API](https://apis.io/apis/mistral/mistral-fim-api/) — Fill-in-the-Middle code completion operations
+- [Mistral AI Models API](https://apis.io/apis/mistral/mistral-models-api/) — Model management operations
+- [Mistral AI OCR API](https://apis.io/apis/mistral/mistral-ocr-api/) — Document OCR and text extraction operations
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [Mistral AI Streaming Completions API](https://apis.io/asyncapis/mistral/mistral-asyncapi/)
+- [Mistral Webhooks](https://apis.io/asyncapis/mistral/mistral-webhooks/)
 
 #### Event channels (3)
 
@@ -169,36 +170,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Mistral AI Agentic Access](https://apis.io/agentic-access/mistral/mistral-agentic-access/)
 
-#### JSON Schema (94)
+#### JSON Schema (210)
 
 The data models the API reads and writes.
 
+- [AdminApiKeysUsageOut](https://apis.io/schemas/mistral/mistral-admin-api-keys-usage-out/)
+- [AdminAPIKeysOut](https://apis.io/schemas/mistral/mistral-admin-apikeys-out/)
+- [AdminAssignGroupToWorkspaceIn](https://apis.io/schemas/mistral/mistral-admin-assign-group-to-workspace-in/)
+- [AdminCreateAPIKeyIN](https://apis.io/schemas/mistral/mistral-admin-create-apikey-in/)
+- [AdminCreatedAPIKeyOut](https://apis.io/schemas/mistral/mistral-admin-created-apikey-out/)
+- [AdminLimitIn](https://apis.io/schemas/mistral/mistral-admin-limit-in/)
+- [AdminLimitOut](https://apis.io/schemas/mistral/mistral-admin-limit-out/)
+- [AdminOrganizationMemberOUT](https://apis.io/schemas/mistral/mistral-admin-organization-member-out/)
+- [AdminOrganizationMemberUpdate](https://apis.io/schemas/mistral/mistral-admin-organization-member-update/)
+- [AdminProvisionGroupToWorkspaceIn](https://apis.io/schemas/mistral/mistral-admin-provision-group-to-workspace-in/)
+- [AdminScimSyncRunOUT](https://apis.io/schemas/mistral/mistral-admin-scim-sync-run-out/)
+- [AdminScimSyncTriggerIN](https://apis.io/schemas/mistral/mistral-admin-scim-sync-trigger-in/)
+- [AdminScimSyncTriggerOUT](https://apis.io/schemas/mistral/mistral-admin-scim-sync-trigger-out/)
+- [AdminUpdateGroupWorkspaceAssignmentIn](https://apis.io/schemas/mistral/mistral-admin-update-group-workspace-assignment-in/)
+- [AdminUserGroupMembersOut](https://apis.io/schemas/mistral/mistral-admin-user-group-members-out/)
+- [AdminUserGroupOut](https://apis.io/schemas/mistral/mistral-admin-user-group-out/)
+- [AdminUserOUT](https://apis.io/schemas/mistral/mistral-admin-user-out/)
+- [AdminWorkspaceEnrichedOUT](https://apis.io/schemas/mistral/mistral-admin-workspace-enriched-out/)
+- [Agent](https://apis.io/schemas/mistral/mistral-agent/)
+- [AgentAliasResponse](https://apis.io/schemas/mistral/mistral-agent-alias-response/)
 - [AgentCompletionRequest](https://apis.io/schemas/mistral/mistral-agent-completion-request/)
 - [AgentCompletionResponse](https://apis.io/schemas/mistral/mistral-agent-completion-response/)
 - [AgentCompletionStreamResponse](https://apis.io/schemas/mistral/mistral-agent-completion-stream-response/)
-- [AgentCompletionChoice](https://apis.io/schemas/mistral/mistral-agentcompletionchoice/)
-- [AgentCompletionRequest](https://apis.io/schemas/mistral/mistral-agentcompletionrequest/)
-- [AgentCompletionResponse](https://apis.io/schemas/mistral/mistral-agentcompletionresponse/)
-- [AgentCompletionStreamResponse](https://apis.io/schemas/mistral/mistral-agentcompletionstreamresponse/)
-- [Mistral AI Batch Job](https://apis.io/schemas/mistral/mistral-batch-job/)
-- [BatchJobList](https://apis.io/schemas/mistral/mistral-batch-job-list/)
-- [BatchJob](https://apis.io/schemas/mistral/mistral-batchjob/)
-- [BatchJobList](https://apis.io/schemas/mistral/mistral-batchjoblist/)
-- [Mistral Chat Completion](https://apis.io/schemas/mistral/mistral-chat-completion/)
-- [ChatCompletionRequest](https://apis.io/schemas/mistral/mistral-chat-completion-request/)
-- [ChatCompletionResponse](https://apis.io/schemas/mistral/mistral-chat-completion-response/)
-- [ChatModerationRequest](https://apis.io/schemas/mistral/mistral-chat-moderation-request/)
-- [ChatCompletionChoice](https://apis.io/schemas/mistral/mistral-chatcompletionchoice/)
-- [ChatCompletionRequest](https://apis.io/schemas/mistral/mistral-chatcompletionrequest/)
-- [ChatCompletionResponse](https://apis.io/schemas/mistral/mistral-chatcompletionresponse/)
-- [ChatCompletionStreamResponse](https://apis.io/schemas/mistral/mistral-chatcompletionstreamresponse/)
-- [ChatMessage](https://apis.io/schemas/mistral/mistral-chatmessage/)
-- [ChatModerationRequest](https://apis.io/schemas/mistral/mistral-chatmoderationrequest/)
-- [Choice](https://apis.io/schemas/mistral/mistral-choice/)
-- [ContentPart](https://apis.io/schemas/mistral/mistral-contentpart/)
-- [CreateBatchJobRequest](https://apis.io/schemas/mistral/mistral-create-batch-job-request/)
-- [CreateFineTuningJobRequest](https://apis.io/schemas/mistral/mistral-create-fine-tuning-job-request/)
-- …and 69 more published on APIs.io
+- [AgentConversation](https://apis.io/schemas/mistral/mistral-agent-conversation/)
+- [AgentListPage](https://apis.io/schemas/mistral/mistral-agent-list-page/)
+- …and 185 more published on APIs.io
 
 #### JSON Structure (1)
 
